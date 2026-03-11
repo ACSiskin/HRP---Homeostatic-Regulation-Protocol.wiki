@@ -14,7 +14,7 @@ Before proceeding, ensure your system has the following installed:
 Download the core architecture to your local machine using Git:
 
 ```bash
-git clone [https://github.com/ACSiskin/HRP---Homeostatic-Regulation-Protocol.git](https://github.com/ACSiskin/HRP---Homeostatic-Regulation-Protocol.git)
+git clone https://github.com/ACSiskin/HRP---Homeostatic-Regulation-Protocol.git
 cd HRP---Homeostatic-Regulation-Protocol
 ```
 
