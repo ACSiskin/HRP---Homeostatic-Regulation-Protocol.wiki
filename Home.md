@@ -1,6 +1,8 @@
 # MIND_OS: Core Documentation
 
-<img src="https://raw.githubusercontent.com/ACSiskin/HRP---Homeostatic-Regulation-Protocol/main/docs/assets/HRP_logo_white.png" alt="MIND_OS / HRP Logo" width="250">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ACSiskin/HRP---Homeostatic-Regulation-Protocol/main/docs/assets/HRP_logo_white.png" alt="MIND_OS / HRP Logo" width="250">
+</p>
 
 Welcome to the official documentation for **MIND_OS v1.0**, a state-driven Cognitive Operating System governed by the Homeostatic Regulation Protocol (HRP).
 
